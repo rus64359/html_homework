@@ -1,0 +1,39 @@
+body
+.red-text{
+    color: red;
+}
+.bold-text
+{
+font-weight: bold;
+}
+.green-text {
+color: green;
+}
+.blue-text
+{
+color: blue;
+}
+.gold-text{
+color: gold;
+}
+.xx-small{
+    font-size: xx-small;
+}
+.x-small {
+    font-size: x-small;
+}
+.medium {
+    font-size: medium;
+}
+.x-large {
+    font-size: x-large;
+}
+.large {
+    font-size: large;
+}
+.small {
+    font-size: small;
+}
+.xx-large {
+    font-size: xx-large;
+}
